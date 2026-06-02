@@ -1,0 +1,12 @@
+Power BI DAX Measures
+
+Total Revenue = SUM(fact_retail_sales[net_revenue])
+Gross Revenue = SUM(fact_retail_sales[gross_revenue])
+Discount Amount = SUM(fact_retail_sales[discount_amount])
+Units Sold = SUM(fact_retail_sales[quantity])
+Transaction Count = DISTINCTCOUNT(fact_retail_sales[transaction_id])
+Distinct Customers = DISTINCTCOUNT(fact_retail_sales[customer_id])
+Average Order Value = DIVIDE([Total Revenue], [Transaction Count])
+Discount Rate = DIVIDE([Discount Amount], [Gross Revenue])
+Revenue per Customer = DIVIDE([Total Revenue], [Distinct Customers])
+Successful Revenue = CALCULATE([Total Revenue], fact_retail_sales[payment_status] = "Successful")

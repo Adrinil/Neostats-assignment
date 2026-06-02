@@ -1,0 +1,6 @@
+metric,value
+raw_rows,8494
+duplicate_transaction_rows_removed,494
+invalid_rows_quarantined,1717
+missing_price_values_imputed_from_product_dim,809
+rows_with_missing_product_dimension_match,0

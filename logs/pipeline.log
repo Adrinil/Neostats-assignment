@@ -1,0 +1,5 @@
+2026-06-02 12:06:28,394 | INFO | Loaded product dimension: 10 rows
+2026-06-02 12:06:28,820 | INFO | Loaded retail_data_1: 4243 rows
+2026-06-02 12:06:29,281 | INFO | Loaded retail_data_2: 4251 rows
+2026-06-02 12:06:29,448 | INFO | Cleaned transactions: 6283 curated rows
+2026-06-02 12:06:29,579 | INFO | Pipeline completed successfully. Outputs written under C:\Users\adrin\Documents\Codex\2026-06-02\files-mentioned-by-the-user-data\outputs\retail_data_engineering_solution\Data

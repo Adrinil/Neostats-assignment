@@ -1,0 +1,11 @@
+product_id,standard_product_price,product_name_standard,category_standard
+101,250000,Laptop,Electronics
+102,70000,Phone,Electronics
+103,1300,Shirt,Clothing
+104,8000,Shoes,Clothing
+105,45000,Tv,Electronics
+106,80000,Sofa,Furniture
+107,50000,Dining Table,Furniture
+108,15000,Mixer Grinder,Home Appliances
+109,65000,Refrigerator,Home Appliances
+110,45000,Microwave,Home Appliances
